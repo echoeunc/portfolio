@@ -1,0 +1,139 @@
+{
+  "profile": {
+    "name": "Alex Kim",
+    "role": "Senior Product Manager",
+    "location": "Seoul, KR / Open to US Relocation",
+    "email": "alex.kim@example.com",
+    "linkedin": "https://linkedin.com/in/your-handle",
+    "github": "https://github.com/your-handle",
+    "til": "https://github.com/your-handle/til"
+  },
+  "nav": {
+    "experience": "Experience",
+    "resume": "Resume"
+  },
+  "hero": {
+    "eyebrow": "10+ Years in IT Product Management · US & Korea",
+    "title": "Turning ambiguous systems and data into high-impact products.",
+    "subtitle": "Senior Product Manager specializing in complex platform integrations, data-driven growth, and aligning engineering, design, and business teams across global markets.",
+    "ctaResume": "View Resume",
+    "ctaLinkedin": "LinkedIn",
+    "ctaTil": "TIL (Today I Learned)"
+  },
+  "keywords": [
+    { "id": "problem-solver", "label": "Problem Solver" },
+    { "id": "cross-functional", "label": "Cross-Functional Communication" },
+    { "id": "data-driven", "label": "Data-Driven Strategy" },
+    { "id": "system-integration", "label": "System Integration" },
+    { "id": "fast-learner", "label": "Fast Learner" }
+  ],
+  "experience": {
+    "heading": "Selected Work by Competency",
+    "description": "Filter key initiatives by core product management strength.",
+    "allLabel": "All",
+    "labels": {
+      "problem": "Problem",
+      "action": "Action & Ownership",
+      "impact": "Measurable Impact",
+      "moreDetails": "+ Context & Trade-offs",
+      "hideDetails": "− Hide Details"
+    }
+  },
+  "projects": [
+    {
+      "title": "Global Checkout & Payment Gateway Unification",
+      "company": "Company A",
+      "period": "2024 – 2025",
+      "keywords": ["system-integration", "problem-solver"],
+      "problem": "Fragmented regional payment APIs caused a 14% checkout failure rate and blocked expansion into North American markets.",
+      "action": "Defined a unified orchestration layer across 4 payment service providers, authored API specs with backend leads, and phased the rollout with zero downtime.",
+      "impact": "Reduced payment failures by 62% and unlocked $4.2M in incremental annual GMV within two quarters.",
+      "details": "Trade-off: Prioritized idempotency and fallback routing over custom local wallets in Phase 1 to hit the Q3 US launch deadline."
+    },
+    {
+      "title": "Self-Serve Onboarding Funnel Redesign",
+      "company": "Company A",
+      "period": "2023 – 2024",
+      "keywords": ["data-driven", "problem-solver"],
+      "problem": "B2B trial signups dropped off by 58% before completing workspace setup due to manual configuration bottlenecks.",
+      "action": "Instrumented cohort event tracking, ran 6 iterative A/B experiments, and replaced multi-step forms with smart defaults and interactive checklists.",
+      "impact": "Increased 14-day activation rate by +21% and cut time-to-first-value from 3 days to 18 minutes.",
+      "details": "Partnered with Data Analytics to redefine the North Star activation metric around 'first shared workflow' rather than 'account created'."
+    },
+    {
+      "title": "AI-Assisted Support Triage & Knowledge Search",
+      "company": "Company B",
+      "period": "2022 – 2023",
+      "keywords": ["fast-learner", "cross-functional"],
+      "problem": "Support ticket volume scaled 3x faster than headcount, dragging enterprise SLA compliance below 85%.",
+      "action": "Ramped up on RAG evaluation pipelines in 3 weeks, aligned Legal, CS, and ML teams on guardrails, and shipped an internal agent copilot.",
+      "impact": "Cut average ticket resolution time by 34% and lifted SLA compliance to 96.5%.",
+      "details": "Built a human-in-the-loop feedback widget so support leads could flag hallucinations and retrain retrieval weights weekly."
+    }
+  ],
+  "footer": {
+    "note": "Built as a lightweight static site on GitHub Pages.",
+    "copiedToast": "Email copied to clipboard!"
+  },
+  "resume": {
+    "downloadPdfLabel": "Download PDF",
+    "printLabel": "Print",
+    "pdfPath": "assets/Resume_EN.pdf",
+    "sections": {
+      "summary": "Executive Summary",
+      "experience": "Professional Experiences",
+      "projects": "Projects & Activities",
+      "education": "Education",
+      "certifications": "Certifications",
+      "skills": "Skills"
+    },
+    "summary": "Senior Product Manager with 10+ years of experience shipping B2B SaaS and consumer IT products across Korea and the US. Proven track record in system integration, data-driven experimentation, and leading cross-functional squads of 15+ engineers and designers.",
+    "experiences": [
+      {
+        "role": "Lead Product Manager",
+        "company": "Company A",
+        "location": "Seoul, South Korea",
+        "period": "2022 – Present",
+        "bullets": [
+          "Owned the core platform and checkout roadmap serving 1.2M monthly active users across APAC and North America.",
+          "Led unified payment gateway integration across 4 PSPs, cutting checkout errors by 62% and adding $4.2M ARR.",
+          "Established quarterly OKR and experimentation cadence across 3 product squads (18 engineers, 4 designers)."
+        ]
+      },
+      {
+        "role": "Senior Product Manager",
+        "company": "Company B",
+        "location": "Seoul, South Korea",
+        "period": "2018 – 2022",
+        "bullets": [
+          "Launched 0-to-1 enterprise workflow suite adopted by 450+ mid-market accounts within 12 months.",
+          "Migrated legacy ERP sync jobs to event-driven webhooks, reducing customer support tickets by 40%."
+        ]
+      }
+    ],
+    "projectsAndActivities": [
+      {
+        "title": "TIL (Today I Learned) — Product & Tech Notes",
+        "period": "2023 – Present",
+        "description": "Public GitHub repository documenting hands-on experiments in SQL analytics, API design, and AI prototyping."
+      }
+    ],
+    "education": [
+      {
+        "school": "University Name",
+        "degree": "B.S. in Computer Science / Business Administration",
+        "period": "2010 – 2014"
+      }
+    ],
+    "certifications": [
+      "Certified Scrum Product Owner (CSPO)",
+      "AWS Certified Cloud Practitioner"
+    ],
+    "skills": [
+      { "category": "Product", "items": "Roadmap Strategy, PRD & Spec Writing, A/B Testing, Funnel Analytics, Pricing" },
+      { "category": "Technical", "items": "REST APIs, Webhooks, SQL, Python (Basics), Git/GitHub, System Architecture" },
+      { "category": "Tools", "items": "Jira, Linear, Figma, Amplitude, Mixpanel, GA4, Notion" },
+      { "category": "Languages", "items": "Korean (Native), English (Full Professional Proficiency)" }
+    ]
+  }
+}
