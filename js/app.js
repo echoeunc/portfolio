@@ -25,14 +25,12 @@
     localStorage.setItem("portfolio_lang", lang);
     document.documentElement.lang = lang;
 
-    // Keep URL ?lang= in sync if already present
     const url = new URL(window.location.href);
     if (url.searchParams.has("lang")) {
       url.searchParams.set("lang", lang);
       window.history.replaceState({}, "", url);
     }
 
-    // Update active state on toggle buttons
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.lang === lang);
     });
@@ -43,7 +41,7 @@
       currentData = await res.json();
       renderGlobal(currentData);
       if (PAGE === "home") renderHome(currentData);
-      if (PAGE === "resume") renderResume(currentData);
+      if (PAGE === "til") renderTil(currentData);
     } catch (err) {
       console.error(err);
     }
@@ -51,13 +49,21 @@
 
   function renderGlobal(data) {
     document.title =
-      PAGE === "resume"
-        ? `${data.nav.resume} — ${data.profile.name}`
+      PAGE === "til"
+        ? `${data.nav.til} — ${data.profile.name}`
         : `${data.profile.name} — ${data.profile.role}`;
 
     document.getElementById("nav-brand").textContent = data.profile.name;
-    document.getElementById("nav-experience").textContent = data.nav.experience;
-    document.getElementById("nav-resume").textContent = data.nav.resume;
+    document.getElementById("nav-portfolio").textContent = data.nav.portfolio;
+    document.getElementById("nav-til").textContent = data.nav.til;
+
+    const navResume = document.getElementById("nav-resume");
+    navResume.textContent = data.nav.resume;
+    navResume.href = `${BASE_PATH}/${data.profile.resumePdf}`;
+
+    const navLinkedin = document.getElementById("nav-linkedin");
+    navLinkedin.textContent = data.nav.linkedin;
+    navLinkedin.href = data.profile.linkedin;
 
     document.getElementById("footer-note").textContent = data.footer.note;
     document.getElementById("footer-linkedin").href = data.profile.linkedin;
@@ -73,14 +79,15 @@
     document.getElementById("hero-title").textContent = data.hero.title;
     document.getElementById("hero-subtitle").textContent = data.hero.subtitle;
 
-    document.getElementById("cta-resume").textContent = data.hero.ctaResume;
+    const ctaResume = document.getElementById("cta-resume");
+    ctaResume.textContent = data.hero.ctaResume;
+    ctaResume.href = `${BASE_PATH}/${data.profile.resumePdf}`;
+
     const linkedinCta = document.getElementById("cta-linkedin");
     linkedinCta.textContent = data.hero.ctaLinkedin;
     linkedinCta.href = data.profile.linkedin;
 
-    const tilCta = document.getElementById("cta-til");
-    tilCta.textContent = data.hero.ctaTil;
-    tilCta.href = data.profile.til;
+    document.getElementById("cta-til").textContent = data.hero.ctaTil;
 
     document.getElementById("exp-heading").textContent = data.experience.heading;
     document.getElementById("exp-desc").textContent = data.experience.description;
@@ -91,8 +98,7 @@
 
   function renderKeywordFilters(data) {
     const container = document.getElementById("keyword-filters");
-    const allPill = { id: "all", label: data.experience.allLabel };
-    const items = [allPill, ...data.keywords];
+    const items = [{ id: "all", label: data.experience.allLabel }, ...data.keywords];
 
     container.innerHTML = items
       .map(
@@ -174,93 +180,44 @@
     });
   }
 
-  function renderResume(data) {
-    const r = data.resume;
-    document.getElementById("resume-name").textContent = data.profile.name;
-    document.getElementById("resume-role").textContent = data.profile.role;
-    document.getElementById("resume-meta").textContent =
-      `${data.profile.location} · ${data.profile.email}`;
+  async function renderTil(data) {
+    document.getElementById("til-heading").textContent = data.til.heading;
+    document.getElementById("til-desc").textContent = data.til.description;
 
-    const pdfBtn = document.getElementById("download-pdf-btn");
-    pdfBtn.textContent = r.downloadPdfLabel;
-    pdfBtn.href = `${BASE_PATH}/${r.pdfPath}`;
+    const feed = document.getElementById("til-feed");
+    if (feed.dataset.loaded === "true") return;
 
-    document.getElementById("print-btn").textContent = r.printLabel;
+    try {
+      const res = await fetch("./posts.json");
+      const posts = await res.json();
 
-    const container = document.getElementById("resume-content");
-    container.innerHTML = `
-      <section class="resume-section">
-        <h2 class="resume-section-title">${r.sections.summary}</h2>
-        <p>${r.summary}</p>
-      </section>
+      const renderedPosts = await Promise.all(
+        posts.map(async (post) => {
+          const mdRes = await fetch(`./posts/${post.file}`);
+          const mdText = await mdRes.text();
+          const html = window.marked ? window.marked.parse(mdText) : mdText;
+          const tagsHtml = (post.tags || [])
+            .map((t) => `<span class="tag">${t}</span>`)
+            .join("");
 
-      <section class="resume-section">
-        <h2 class="resume-section-title">${r.sections.experience}</h2>
-        ${r.experiences
-          .map(
-            (exp) => `
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">${exp.role} — ${exp.company}</span>
-              <span class="resume-item-date">${exp.period}</span>
-            </div>
-            <div class="resume-item-sub">${exp.location}</div>
-            <ul class="resume-bullets">
-              ${exp.bullets.map((b) => `<li>${b}</li>`).join("")}
-            </ul>
-          </div>`
-          )
-          .join("")}
-      </section>
+          return `
+            <article class="til-card">
+              <div class="til-meta">
+                <time datetime="${post.date}">${post.date}</time>
+                <div class="project-tags">${tagsHtml}</div>
+              </div>
+              <h2 class="til-title">${post.title}</h2>
+              <div class="markdown-body">${html}</div>
+            </article>`;
+        })
+      );
 
-      <section class="resume-section">
-        <h2 class="resume-section-title">${r.sections.projects}</h2>
-        ${r.projectsAndActivities
-          .map(
-            (item) => `
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">${item.title}</span>
-              <span class="resume-item-date">${item.period}</span>
-            </div>
-            <p class="resume-item-sub">${item.description}</p>
-          </div>`
-          )
-          .join("")}
-      </section>
-
-      <section class="resume-section">
-        <h2 class="resume-section-title">${r.sections.education}</h2>
-        ${r.education
-          .map(
-            (edu) => `
-          <div class="resume-item">
-            <div class="resume-item-header">
-              <span class="resume-item-title">${edu.school}</span>
-              <span class="resume-item-date">${edu.period}</span>
-            </div>
-            <div class="resume-item-sub">${edu.degree}</div>
-          </div>`
-          )
-          .join("")}
-      </section>
-
-      <section class="resume-section">
-        <h2 class="resume-section-title">${r.sections.certifications}</h2>
-        <ul class="resume-bullets">
-          ${r.certifications.map((c) => `<li>${c}</li>`).join("")}
-        </ul>
-      </section>
-
-      <section class="resume-section">
-        <h2 class="resume-section-title">${r.sections.skills}</h2>
-        <div class="skills-grid">
-          ${r.skills
-            .map((s) => `<div><strong>${s.category}:</strong> ${s.items}</div>`)
-            .join("")}
-        </div>
-      </section>
-    `;
+      feed.innerHTML = renderedPosts.join("");
+      feed.dataset.loaded = "true";
+    } catch (err) {
+      console.error(err);
+      feed.innerHTML = `<p class="section-desc">Unable to load TIL posts.</p>`;
+    }
   }
 
   function copyEmail(email, message) {
@@ -272,7 +229,6 @@
     });
   }
 
-  // Bind language switcher buttons
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (btn.dataset.lang !== currentLang) {
