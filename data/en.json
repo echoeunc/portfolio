@@ -45,14 +45,104 @@
   },
   "projects": [
     {
-      "title": "Global Checkout & Payment Gateway Unification",
-      "company": "Company A",
-      "period": "2024 – 2025",
+      "title": "Prepaid Balance System Re-architecture & Migration",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2024.02 – 2025.02",
+      "keywords": ["system-integration", "problem-solver", "cross-functional"],
+      "problem": "Legacy system aging and 2B+ accumulated rows caused rising transaction errors and latency, while rigid balance architecture blocked new product launches amid fragmented requirements.",
+      "action": "Stepped in as Project Lead to consolidate requirements and communication lines, designed a new scalable prepaid balance architecture, and led the migration of existing user balances.",
+      "impact": "Delivered a scalable core payment architecture ready for new services and brought a stalled, complex initiative back on schedule.",
+      "details": "Role: Product Lead & Co-PM. Owned PRD consolidation, cross-team alignment, core policy design, and backend architecture planning."
+    },
+    {
+      "title": "In-House CDP Build & External DMP Replacement",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2023.08 – 2024.07",
+      "keywords": ["data-driven", "cross-functional", "system-integration"],
+      "problem": "The shutdown of an external DMP vendor left a critical gap in ad targeting, while siloed internal data teams made unified data utilization difficult.",
+      "action": "Audited internal data assets across departments, defined CDP data schemas, and aligned data/ad-tech stakeholders to build an in-house CDP connected to the ad platform.",
+      "impact": "Successfully replaced the external DMP, saving ~₩300M/month (~$220K/mo) and establishing a unified internal data pipeline.",
+      "details": "Role: Co-PM. Led internal data inventory mapping, CDP attribute definitions, and cross-departmental alignment."
+    },
+    {
+      "title": "SmileCash Auto-Charge & Payment Launch",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2020.07 – 2021.04",
+      "keywords": ["data-driven", "system-integration"],
+      "problem": "Needed a self-reinforcing payment ecosystem to drive user lock-in as Open Banking lowered prepaid top-up fees.",
+      "action": "Designed an automated prepaid recharge and seamless checkout flow, paired with a differentiated rewards loop to encourage repeat usage across internal and external merchants.",
+      "impact": "Grew Big Smile Day cash-payment GMV by 65.35% MoM (beating the 60% goal) and reached ₩47.3B (~$35M) in annual volume—58% above the ₩30B target.",
+      "details": "Role: Project Lead & PM. Owned end-to-end payment architecture and external merchant checkout flows."
+    },
+    {
+      "title": "Open Banking Consent Flow & Limit-Fallback Optimization",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2020.08 – 2020.09",
+      "keywords": ["problem-solver", "data-driven"],
+      "problem": "Mandatory Open Banking consent screens triggered a spike in CS inquiries, and single-transaction limits caused frequent payment failures.",
+      "action": "Embedded consent inline into the account entry page (cutting flow steps from 8 to 6) and built automatic fallback routing to firm-banking when transactions exceeded Open Banking limits.",
+      "impact": "Eliminated 100% of consent-related CS tickets (target: 90%) and reduced limit-exceeded payment failures by over 70% (target: 50%).",
+      "details": "Role: Project Lead & PM. Designed the streamlined UX flow and automated fallback policy."
+    },
+    {
+      "title": "Anonymous Corporate Card Integration for SmilePay",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2022.01 – 2023.04",
+      "keywords": ["problem-solver", "cross-functional"],
+      "problem": "Lack of support for anonymous corporate cards depressed B2B buyer payment activation on Gmarket/Auction and weakened competitiveness against rivals.",
+      "action": "Launched anonymous corporate card registration and checkout, integrating corporate joint-certificate authentication to satisfy card issuers' security requirements.",
+      "impact": "Increased B2B member payment registration rate by +10% and B2B payment volume by +20% within 3 months of launch.",
+      "details": "Role: Project Lead & PM. Led end-to-end process/UI planning and cross-functional coordination with card issuers and internal teams."
+    },
+    {
+      "title": "SmilePay Proprietary Offline In-Store Payment Launch",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2022.01 – 2022.08",
+      "keywords": ["system-integration", "cross-functional"],
+      "problem": "Partner-dependent offline payments limited scalability, while acquisition by Shinsegae Group opened new affiliate integration opportunities.",
+      "action": "Co-led the build of a proprietary offline payment system featuring one-step checkout with automatic coupon application and affiliate loyalty point integration.",
+      "impact": "Captured 5%+ payment share across Shinsegae Group affiliates.",
+      "details": "Role: Co-PM. Owned affiliate integrations (employee discounts, coupons) and web/app frontend specifications."
+    },
+    {
+      "title": "SmilePay User Analytics & Admin Overhaul",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2022.01 – 2022.03",
+      "keywords": ["data-driven", "problem-solver"],
+      "problem": "Mismatched reporting definitions and slow admin table loads created bottlenecks for teams tracking service health.",
+      "action": "Redesigned analytics admin pages around actual stakeholder reporting needs and restructured underlying statistics tables for faster query extraction.",
+      "impact": "Cut recurring analytics and data-request turnaround time by 50%.",
+      "details": "Role: Project Lead & PM. Led reporting data structure design and admin tool planning."
+    },
+    {
+      "title": "Merchant Integration Model Management System",
+      "company": "Gmarket (eBay Korea)",
+      "period": "2024.02 – 2024.06",
       "keywords": ["system-integration", "problem-solver"],
-      "problem": "Fragmented regional payment APIs caused a 14% checkout failure rate and blocked expansion into North American markets.",
-      "action": "Defined a unified orchestration layer across 4 payment service providers, authored API specs with backend leads, and phased the rollout with zero downtime.",
-      "impact": "Reduced payment failures by 62% and unlocked $4.2M in incremental annual GMV within two quarters.",
-      "details": "Trade-off: Prioritized idempotency and fallback routing over custom local wallets in Phase 1 to hit the Q3 US launch deadline."
+      "problem": "Merchants were managed under one umbrella despite using different integration models, forcing teams to dig through historical logs during troubleshooting.",
+      "action": "Standardized merchant integration model definitions and built a dedicated database table and admin interface to classify and track each merchant.",
+      "impact": "Significantly improved operational visibility and sped up merchant configuration checks across teams.",
+      "details": "Role: PM. Owned data model design, admin UX planning, and merchant-by-merchant taxonomy cleanup."
+    },
+    {
+      "title": "Government Financial MyData Pilot Launch",
+      "company": "PAYCO",
+      "period": "2019.05 – 2019.11",
+      "keywords": ["fast-learner", "system-integration", "cross-functional"],
+      "problem": "Selected for the government's financial MyData pilot, requiring rapid integration with 6 financial institutions under a tight regulatory deadline.",
+      "action": "Defined data specifications and user-centric features (data downloads, data receipts) while designing shared branching templates to minimize engineering overhead across 6 partner flows.",
+      "impact": "Successfully delivered the 6-institution MyData pilot on schedule with reusable integration architecture.",
+      "details": "Role: PM (Core Modules). Owned MyData connection/management, data export, data receipt UX, and data item specifications."
+    },
+    {
+      "title": "QR Payment (Dynamic/Static MPM) & ZeroPay Launch",
+      "company": "PAYCO",
+      "period": "2018.01 – 2019.02",
+      "keywords": ["fast-learner", "system-integration"],
+      "problem": "Needed to rapidly expand offline merchant coverage across kiosks and ZeroPay merchants with minimal engineering resources and zero checkout friction.",
+      "action": "Built dynamic MPM flows for kiosk partners, integration guides for static QR vendors, and a streamlined ZeroPay menu reusing existing UI components to hit tight deadlines.",
+      "impact": "Expanded offline payment footprint across kiosk and ZeroPay merchants while minimizing user drop-off at checkout.",
+      "details": "Role: Frontend PM. Owned QR/ZeroPay app payment flows, partner integration follow-up, and post-launch maintenance."
     }
   ],
   "til": {
