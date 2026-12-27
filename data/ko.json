@@ -1,17 +1,139 @@
-"profile": {
+{
+  "profile": {
     "name": "조은",
-    "role": "시니어 프로덕트 매니저",
+    "role": "Senior Product Manager",
     "email": "eunc.echo@gmail.com",
     "linkedin": "https://www.linkedin.com/in/euncho/",
     "resumePdf": "assets/Resume_KR.pdf"
   },
   "nav": {
-    "portfolio": "포트폴리오",
+    "portfolio": "Portfolio",
     "til": "TIL",
-    "resume": "이력서",
+    "resume": "Resume",
     "linkedin": "LinkedIn"
   },
-  "til": {
-    "heading": "TIL (오늘 배운 것)",
-    "description": "프로덕트 전략, 시스템 통합, 기술 실험에 대한 짧은 기록입니다."
+  "hero": {
+    "eyebrow": "IT 프로덕트 매니지먼트 10년+ · 한국 & 미국 시장",
+    "title": "복잡한 시스템과 데이터를 실질적인 비즈니스 성과로 연결합니다.",
+    "subtitle": "플랫폼 시스템 통합, 데이터 기반 그로스 전략, 그리고 개발·디자인·비즈니스 조직 간의 명확한 협업을 통해 제품을 성장시키는 시니어 PM입니다.",
+    "ctaResume": "이력서 보기",
+    "ctaLinkedin": "LinkedIn",
+    "ctaTil": "TIL (학습 기록)"
+  },
+  "keywords": [
+    { "id": "problem-solver", "label": "문제 해결 (Problem Solver)" },
+    { "id": "cross-functional", "label": "크로스펑셔널 협업" },
+    { "id": "data-driven", "label": "데이터 기반 전략" },
+    { "id": "system-integration", "label": "시스템 통합" },
+    { "id": "fast-learner", "label": "빠른 학습력" }
+  ],
+  "experience": {
+    "heading": "핵심 역량별 주요 프로젝트",
+    "description": "키워드를 선택해 관련 프로젝트와 성과를 빠르게 확인하세요.",
+    "allLabel": "전체",
+    "labels": {
+      "problem": "문제 정의",
+      "action": "실행 및 역할",
+      "impact": "핵심 성과",
+      "moreDetails": "+ 의사결정 배경 보기",
+      "hideDetails": "− 접기"
+    }
+  },
+  "projects": [
+    {
+      "title": "글로벌 결제 게이트웨이(PG) 통합 및 오케스트레이션 구축",
+      "company": "Company A",
+      "period": "2024 – 2025",
+      "keywords": ["system-integration", "problem-solver"],
+      "problem": "국가별 파편화된 결제 API 구조로 인해 결제 실패율이 14%에 달했고, 북미 시장 확장이 지연되고 있었습니다.",
+      "action": "4개 글로벌 PG사를 연동하는 통합 오케스트레이션 구조를 설계하고, 백엔드 리드와 API 스펙을 정의해 무중단 단계적 전환을 리드했습니다.",
+      "impact": "결제 실패율을 62% 절감하고, 출시 2분기 내 연간 GMV 420만 달러 추가 확보에 기여했습니다.",
+      "details": "트레이드오프: 북미 Q3 출시 일정을 맞추기 위해 1단계에서는 로컬 간편결제 추가보다 멱등성 보장과 장애 시 자동 폴백(Fallback) 라우팅을 우선 구현했습니다."
+    },
+    {
+      "title": "B2B 셀프서브 온보딩 퍼널 전면 개편",
+      "company": "Company A",
+      "period": "2023 – 2024",
+      "keywords": ["data-driven", "problem-solver"],
+      "problem": "초기 워크스페이스 수동 설정 과정의 복잡성으로 인해 무료 체험 가입자의 58%가 핵심 기능 도달 전 이탈했습니다.",
+      "action": "코호트별 이벤트 택소노미를 재설계하고 6차례의 A/B 테스트를 거쳐, 다단계 입력 폼을 기본값 자동 세팅 및 인터랙티브 체크리스트로 전환했습니다.",
+      "impact": "14일 활성 전환율(Activation) +21% 상승, 첫 가치 경험 소요 시간(TTFV)을 3일에서 18분으로 단축했습니다.",
+      "details": "데이터 팀과 협업해 북극성 지표를 '계정 생성'에서 '첫 팀 워크플로우 공유'로 재정의했습니다."
+    },
+    {
+      "title": "AI 기반 고객 문의 자동 분류 및 사내 지식 검색 도구 도입",
+      "company": "Company B",
+      "period": "2022 – 2023",
+      "keywords": ["fast-learner", "cross-functional"],
+      "problem": "CS 인력 증가 대비 문의량이 3배 빠르게 늘어나며 엔터프라이즈 SLA 준수율이 85% 미만으로 하락했습니다.",
+      "action": "3주 만에 RAG 파이프라인 평가 체계를 학습·적용하고, 법무·CS·ML 팀과 가드레일을 합의해 상담원용 코파일럿을 출시했습니다.",
+      "impact": "평균 티켓 처리 시간 34% 단축 및 엔터프라이즈 SLA 준수율 96.5% 달성.",
+      "details": "상담 리드가 오답을 즉시 피드백해 매주 검색 가중치를 개선할 수 있는 Human-in-the-loop 프로세스를 구축했습니다."
+    }
+  ],
+  "footer": {
+    "note": "GitHub Pages 기반의 경량 정적 포트폴리오 사이트입니다.",
+    "copiedToast": "이메일 주소가 복사되었습니다!"
+  },
+  "resume": {
+    "downloadPdfLabel": "PDF 다운로드",
+    "printLabel": "인쇄",
+    "pdfPath": "assets/Resume_KR.pdf",
+    "sections": {
+      "summary": "요약 (Executive Summary)",
+      "experience": "경력 사항 (Professional Experiences)",
+      "projects": "프로젝트 및 대외 활동 (Projects & Activities)",
+      "education": "학력 (Education)",
+      "certifications": "자격증 (Certifications)",
+      "skills": "보유 역량 (Skills)"
+    },
+    "summary": "한국 및 미국 시장을 대상으로 B2B SaaS와 IT 플랫폼 제품을 10년 이상 기획·운영한 시니어 프로덕트 매니저입니다. 복잡한 시스템 통합, 데이터 기반 실험 문화 정착, 15명 이상 규모의 다기능 스쿼드 리딩에 강점이 있습니다.",
+    "experiences": [
+      {
+        "role": "리드 프로덕트 매니저 (Lead PM)",
+        "company": "Company A",
+        "location": "서울",
+        "period": "2022 – 현재",
+        "bullets": [
+          "APAC 및 북미 MAU 120만 규모의 코어 플랫폼 및 결제 로드맵 총괄.",
+          "4개 글로벌 PG 통합 오케스트레이션 구축을 주도해 결제 오류 62% 감소 및 ARR 420만 달러 증대.",
+          "3개 스쿼드(개발 18명, 디자인 4명)의 분기 OKR 및 A/B 테스트 프로세스 정착."
+        ]
+      },
+      {
+        "role": "시니어 프로덕트 매니저 (Senior PM)",
+        "company": "Company B",
+        "location": "서울",
+        "period": "2018 – 2022",
+        "bullets": [
+          "엔터프라이즈 워크플로우 제품을 0-to-1으로 출시해 12개월 내 450개 이상 고객사 확보.",
+          "레거시 ERP 배치 연동을 이벤트 기반 웹훅 구조로 전환해 관련 CS 문의를 40% 절감."
+        ]
+      }
+    ],
+    "projectsAndActivities": [
+      {
+        "title": "TIL (Today I Learned) — 프로덕트 & 테크 학습 기록",
+        "period": "2023 – 현재",
+        "description": "SQL 데이터 분석, API 설계, AI 프로토타이핑 등 실무 학습 내용을 정리하는 공개 GitHub 저장소 운영."
+      }
+    ],
+    "education": [
+      {
+        "school": "OO대학교",
+        "degree": "컴퓨터공학 / 경영학 학사",
+        "period": "2010 – 2014"
+      }
+    ],
+    "certifications": [
+      "CSPO (Certified Scrum Product Owner)",
+      "AWS Certified Cloud Practitioner"
+    ],
+    "skills": [
+      { "category": "프로덕트", "items": "로드맵 전략, PRD/스펙 설계, A/B 테스트, 퍼널 분석, 가격 정책" },
+      { "category": "기술 이해", "items": "REST API, Webhook, SQL, Python(기초), Git/GitHub, 시스템 아키텍처" },
+      { "category": "협업 툴", "items": "Jira, Linear, Figma, Amplitude, Mixpanel, GA4, Notion" },
+      { "category": "언어", "items": "한국어 (원어민), 영어 (비즈니스 능통)" }
+    ]
   }
+}
