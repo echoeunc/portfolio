@@ -7,10 +7,14 @@
     "resumePdf": "assets/Resume_KR.pdf"
   },
   "nav": {
-    "portfolio": "Portfolio",
+    "portfolio": "포트폴리오",
     "til": "TIL",
-    "resume": "Resume",
+    "resume": "이력서",
     "linkedin": "LinkedIn"
+  },
+  "til": {
+    "heading": "TIL (오늘 배운 것)",
+    "description": "프로덕트 전략, 시스템 통합, 기술 실험에 대한 짧은 기록입니다."
   },
   "hero": {
     "eyebrow": "IT 프로덕트 매니지먼트 10년+ · 한국 & 미국 시장",

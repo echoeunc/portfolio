@@ -12,6 +12,10 @@
     "resume": "Resume",
     "linkedin": "LinkedIn"
   },
+  "til": {
+    "heading": "TIL (Today I Learned)",
+    "description": "Short notes on product strategy, system integration, and technical experiments."
+  },
   "hero": {
     "eyebrow": "10+ Years in IT Product Management · US & Korea",
     "title": "Turning ambiguous systems and data into high-impact products.",
