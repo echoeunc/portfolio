@@ -66,12 +66,6 @@
     navLinkedin.href = data.profile.linkedin;
 
     document.getElementById("footer-note").textContent = data.footer.note;
-    document.getElementById("footer-linkedin").href = data.profile.linkedin;
-    document.getElementById("footer-github").href = data.profile.github;
-
-    const copyBtn = document.getElementById("copy-email-btn");
-    copyBtn.textContent = data.profile.email;
-    copyBtn.onclick = () => copyEmail(data.profile.email, data.footer.copiedToast);
   }
 
   function renderHome(data) {

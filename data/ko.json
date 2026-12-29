@@ -17,9 +17,9 @@
     "description": "매일 조금씩 공부하며 쌓아갑니다."
   },
   "hero": {
-    "eyebrow": "IT 프로덕트 매니지먼트",
-    "title": "복잡한 시스템과 데이터를 실질적인 비즈니스 성과로 연결합니다.",
-    "subtitle": "플랫폼 시스템 통합, 데이터 기반 그로스 전략, 그리고 개발·디자인·비즈니스 조직 간의 명확한 협업을 통해 제품을 성장시키는 시니어 PM입니다.",
+    "eyebrow": "Product Manager",
+    "title": "IT 서비스 Product Manager, Problem Solver, 배우는 사람",
+    "subtitle": "생활 기반이 되는 서비스에 관심이 많고 시스템을 논리적으로 기획하는 것을 잘합니다.",
     "ctaResume": "이력서 보기",
     "ctaLinkedin": "LinkedIn",
     "ctaTil": "TIL"
@@ -36,11 +36,11 @@
     "description": "키워드를 선택해 관련 프로젝트와 성과를 빠르게 확인하세요.",
     "allLabel": "전체",
     "labels": {
-      "problem": "문제 정의",
-      "action": "실행 및 역할",
-      "impact": "핵심 성과",
-      "moreDetails": "+ 의사결정 배경 보기",
-      "hideDetails": "− 접기"
+      "problem": "Context",
+      "action": "Execution",
+      "impact": "Results",
+      "moreDetails": "+ Role Details",
+      "hideDetails": "− Close"
     }
   },
   "projects": [
@@ -150,7 +150,6 @@
     "description": "매일 조금씩 공부하며 쌓아갑니다."
   },
   "footer": {
-    "note": "GitHub Pages 기반의 경량 정적 포트폴리오 사이트입니다.",
-    "copiedToast": "이메일 주소가 복사되었습니다!"
+    "note": "Made with Gemini. 포트폴리오 최종 업데이트: 2026. 12. 29."
   }
 }

@@ -149,8 +149,7 @@
     "heading": "TIL (Today I Learned)",
     "description": "Short notes on product strategy, system integration, and technical experiments."
   },
-  "footer": {
-    "note": "Built as a lightweight static site on GitHub Pages.",
-    "copiedToast": "Email copied to clipboard!"
+ "footer": {
+    "note": "Made with Gemini. Portfolio Last updated: 2026. 12. 29."
   }
 }
